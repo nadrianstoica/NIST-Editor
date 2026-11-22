@@ -1,6 +1,6 @@
-# NIST Editor
+# NIST Editor — ANSI/NIST File Viewer, Editor and Validator
 
-### Advanced ANSI/NIST Biometric File Viewer, Editor, Validator & Analysis Tool
+### Free NIST viewer, converter and biometric analysis tool for Windows
 
 **Free for everyone · Works offline · Windows 10/11**
 
@@ -10,7 +10,7 @@
 
 ## Understand, Validate and Edit Biometric Transactions
 
-**NIST Editor** is an independent application for working with ANSI/NIST-ITL biometric interchange files.
+**NIST Editor** is an independent, offline NIST viewer and editor for ANSI/NIST-ITL biometric interchange files. Open and inspect NIST files, view embedded fingerprints, palmprints, facial and iris images, validate biometric records and convert supported Traditional and XML transactions without uploading sensitive data.
 
 Designed for biometric engineers, forensic specialists, system integrators, researchers, and organizations working with biometric identification systems, it brings together file inspection, editing, validation, format conversion, image decoding, and fingerprint quality analysis in one application.
 
@@ -22,7 +22,7 @@ Whether you need to investigate a rejected biometric transaction, validate inter
 
 ## Key Capabilities
 
-### Inspect and Edit ANSI/NIST Files
+### ANSI/NIST File Viewer and Editor
 
 Open and explore biometric transactions through a structured, hierarchical interface.
 
@@ -32,7 +32,7 @@ Open and explore biometric transactions through a structured, hierarchical inter
 - Preserve original data where possible, including binary payloads and source formatting.
 - Automatically maintain structural information such as record lengths and transaction content.
 
-### Validate Against Biometric Standards
+### NIST File Validator — ANSI/NIST-ITL, FBI EBTS and INTERPOL
 
 Identify potential interoperability issues before files reach receiving systems.
 
@@ -53,7 +53,7 @@ Investigate not only *what* changed, but *how the file is represented*.
 - Examine original field-tag formatting, encoding, separators and source bytes.
 - Diagnose differences that can affect receiving-system interoperability.
 
-### Traditional and XML Support
+### NIST XML Converter — Traditional and XML Support
 
 Work with both Traditional ANSI/NIST and supported XML representations.
 
@@ -62,7 +62,7 @@ Work with both Traditional ANSI/NIST and supported XML representations.
 - Preserve supported biometric metadata and binary content.
 - Inspect and validate converted transactions.
 
-### Biometric Image Inspection
+### Biometric Image Viewer
 
 Preview and investigate embedded biometric images using supported decoders and metadata inspection tools.
 
@@ -153,15 +153,23 @@ If the application saves you time or helps your work, a voluntary donation is a 
 
 ---
 
-## Download for Windows
+## How to Open a NIST File on Windows
+
+1. Download the latest Windows release from the link below and extract the ZIP.
+2. Start NIST Editor and use **Open File** to select an ANSI/NIST transaction.
+3. Select a record to inspect its fields and preview supported embedded imagery. Use the validation or comparison tools when needed.
+
+You can use NIST Editor as a viewer without editing the transaction. Supported file interpretation depends on the actual encoding and applicable biometric standard, not just the file extension.
+
+## Download NIST Viewer and Editor for Windows
 
 Download the latest published Windows executable from:
 
 **https://github.com/nadrianstoica/NIST-Editor/releases/latest**
 
-Windows builds use .NET 10 and Microsoft Edge WebView2 technology. Runtime requirements may vary by distribution package.
+The published 2.0.491 Windows build uses a Rust desktop wrapper with Microsoft Edge WebView2 and native image decoders. Runtime requirements may vary by distribution package.
 
-**Latest published version reviewed:** 2.0.467.
+**Latest published version reviewed:** [2.0.491](https://github.com/nadrianstoica/NIST-Editor/releases/tag/2.0.491).
 
 ---
 
